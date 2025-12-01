@@ -1,0 +1,5 @@
+{
+  "name": "Egzamin-INF03",
+  "description": "A Duolingo-style learning platform for the Polish INF.03 vocational exam (HTML, CSS, JS, PHP, Theory), featuring AI-generated questions and gamified progression.",
+  "requestFramePermissions": []
+}
